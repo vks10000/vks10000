@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Vikas Kumar Singh
 
-<!--
-**vks10000/vks10000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tribologist | PhD, Indian Institute of Science (IISc), Bengaluru**
 
-Here are some ideas to get you started:
+I work on friction, wear and lubrication: how surfaces slide, what they lose, and how to measure and model it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+- Friction and wear measurement, including pendulum tribometry
+- Modelling and simulation of friction and dynamics in MATLAB
+
+## Find me elsewhere
+
+- Website: [sites.google.com/view/vikasiisc](https://sites.google.com/view/vikasiisc/home)
+- ORCID: [0009-0007-6919-2281](https://orcid.org/0009-0007-6919-2281)
+- LinkedIn: [in/vikasiisc](https://www.linkedin.com/in/vikasiisc)
